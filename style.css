@@ -1,12 +1,7 @@
 body {
-  background-color: black;
   color: white;
   font-family: 'Times New Roman', Times, serif;
   text-align: left;
-  margin: 0;
-  padding-left: 100px;
-}
-body {
   min-height: 100vh;
   background:
     radial-gradient(
@@ -15,11 +10,26 @@ body {
       transparent 70%
     ),
     #0a0a0a;
-}   
+}
 
 h1 {
   font-size: 100px;
   text-align: left;
   padding-left: 100px;
   color: #00ff66;
+}
+
+h2 {
+  font-size: 30px;
+  text-align: left;
+  padding-left: 0px;
+  color: #636865;
+}
+
+.fotoCampeoes {
+  display: block;
+  width: 400px;
+  max-width: 100%;
+  margin-left: auto;
+  border-radius: 30px;
 }
